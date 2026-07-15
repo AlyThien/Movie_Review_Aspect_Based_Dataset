@@ -83,18 +83,7 @@ We benchmarked four models using Macro-F1 scores over the three expressed sentim
 
 ## 📝 Citation
 
-If you use this dataset or code in your research, please cite our paper:
-
-```bibtex
-@inproceedings{thien2026vimovieabsa,
-  title={ViMovieABSA: A Vietnamese Aspect-Based Sentiment Dataset for Movie Reviews with Reliability-Decomposed Annotation},
-  author={Le Tran Duc Thien and Le Hoang Thai and Nguyen Hien Tran and Phan Nam Thanh and Dao Minh Thien and Huynh Van Tin},
-  booktitle={Proceedings of the Conference},
-  year={2026}
-}
-```
-
----
+Comming soon
 
 ## 📄 License
 
